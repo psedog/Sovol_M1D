@@ -5,7 +5,7 @@
 2nd option. Make it a real printer in your slicer.
 This assumes you are using a Flatpak installation.
 
-Download M1DProfiles.tar.gz
+Download _Profiles Version ####.zip (which ever version you want to try)
 Extract the files.
 Navigate to copy_files.sh
 Right click 
